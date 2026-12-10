@@ -1,16 +1,7 @@
-<!--
-  CARA MENGGANTI ALAMAT GAMBAR SETELAH DEPLOY
-  Banner dan kartu prestasi dibuat oleh proyek readme-cards (Vercel).
-  Setelah proyek itu di-deploy, cari-ganti SEMUA tulisan
-      https://READMECARDS.vercel.app
-  dengan alamat Vercel kamu (tanpa garis miring di akhir), lalu commit.
-  Sebelum itu, banner dan prestasi tampil sebagai gambar rusak.
--->
-
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://READMECARDS.vercel.app/api/banner?theme=dark">
-    <img src="https://READMECARDS.vercel.app/api/banner?theme=light" width="860" alt="Anargya, Information Technology at ITS. Interests: Web Development, Cybersecurity, IoT">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-cards-nine.vercel.app/api/banner?theme=dark">
+    <img src="https://readme-cards-nine.vercel.app/api/banner?theme=light" width="860" alt="Anargya, Information Technology at ITS. Interests: Web Development, Cybersecurity, IoT">
   </picture>
 </p>
 
@@ -26,8 +17,8 @@ Interests: **Web Development**, **Cybersecurity**, and **IoT**.
 ## 🏆 Achievements
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://READMECARDS.vercel.app/api/prestasi?theme=dark">
-    <img src="https://READMECARDS.vercel.app/api/prestasi?theme=light" width="560" alt="1st Place, HOLOGY 9.0 IoT Innovation Proposal, Universitas Brawijaya, 2026: bioacoustic forest monitoring with TinyML and LoRa, 1st of 10 finalists. 2nd Place, Dinacom 11.0, Universitas Dian Nuswantoro, 2026: adaptive learning app for children with dyslexia, 12-hour hackathon, 2nd of 10 finalists. Certificate of Appreciation, ITS Bug Bounty Program, 2026: responsibly reported a file upload vulnerability in an official university web app.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-cards-nine.vercel.app/api/prestasi?theme=dark">
+    <img src="https://readme-cards-nine.vercel.app/api/prestasi?theme=light" width="560" alt="1st Place, HOLOGY 9.0 IoT Innovation Proposal, Universitas Brawijaya, 2026: bioacoustic forest monitoring with TinyML and LoRa, 1st of 10 finalists. 2nd Place, Dinacom 11.0, Universitas Dian Nuswantoro, 2026: adaptive learning app for children with dyslexia, 12-hour hackathon, 2nd of 10 finalists. Certificate of Appreciation, ITS Bug Bounty Program, 2026: responsibly reported a file upload vulnerability in an official university web app.">
   </picture>
 </p>
 <p align="center">
