@@ -30,41 +30,41 @@
 
 ## 🧰 Tools yang aku pakai sekarang
 <p align="center">
-  <img src="https://img.shields.io/badge/OpenBot-186049?style=for-the-badge" alt="OpenBot"/>
-  <img src="https://img.shields.io/badge/n8n-186049?logo=n8n&logoColor=ECE8AF&style=for-the-badge" alt="n8n"/>
-  <img src="https://img.shields.io/badge/Claude-186049?logo=claude&logoColor=ECE8AF&style=for-the-badge" alt="Claude"/>
-  <img src="https://img.shields.io/badge/ESP32-186049?logo=espressif&logoColor=ECE8AF&style=for-the-badge" alt="ESP32"/>
-  <img src="https://img.shields.io/badge/Arduino-186049?logo=arduino&logoColor=ECE8AF&style=for-the-badge" alt="Arduino"/>
-  <img src="https://img.shields.io/badge/TensorFlow%20Lite-186049?logo=tensorflow&logoColor=ECE8AF&style=for-the-badge" alt="TensorFlow Lite"/>
-  <img src="https://img.shields.io/badge/Go-186049?logo=go&logoColor=ECE8AF&style=for-the-badge" alt="Go"/>
-  <img src="https://img.shields.io/badge/TypeScript-186049?logo=typescript&logoColor=ECE8AF&style=for-the-badge" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/React-186049?logo=react&logoColor=ECE8AF&style=for-the-badge" alt="React"/>
+  <img src="https://img.shields.io/badge/OpenBot-F4A6C8?style=for-the-badge" alt="OpenBot"/>
+  <img src="https://img.shields.io/badge/n8n-F4A6C8?logo=n8n&logoColor=5A0F38&style=for-the-badge" alt="n8n"/>
+  <img src="https://img.shields.io/badge/Claude-F4A6C8?logo=claude&logoColor=5A0F38&style=for-the-badge" alt="Claude"/>
+  <img src="https://img.shields.io/badge/ESP32-F4A6C8?logo=espressif&logoColor=5A0F38&style=for-the-badge" alt="ESP32"/>
+  <img src="https://img.shields.io/badge/Arduino-F4A6C8?logo=arduino&logoColor=5A0F38&style=for-the-badge" alt="Arduino"/>
+  <img src="https://img.shields.io/badge/TensorFlow%20Lite-F4A6C8?logo=tensorflow&logoColor=5A0F38&style=for-the-badge" alt="TensorFlow Lite"/>
+  <img src="https://img.shields.io/badge/Go-F4A6C8?logo=go&logoColor=5A0F38&style=for-the-badge" alt="Go"/>
+  <img src="https://img.shields.io/badge/TypeScript-F4A6C8?logo=typescript&logoColor=5A0F38&style=for-the-badge" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/React-F4A6C8?logo=react&logoColor=5A0F38&style=for-the-badge" alt="React"/>
 </p>
 
 ## 🚀 Proyek unggulan
 <p align="center">
-  <a href="https://github.com/Anargyass/aether-wms"><img src="https://github-readme-stats-dpkp.vercel.app/api/pin/?username=anargyass&repo=aether-wms&bg_color=0E2620&border_color=2A5B4F&title_color=D98327&text_color=ECE8AF&icon_color=4A943E" alt="aether-wms"/></a>
-  <a href="https://github.com/Anargyass/dinacom-real"><img src="https://github-readme-stats-dpkp.vercel.app/api/pin/?username=anargyass&repo=dinacom-real&bg_color=0E2620&border_color=2A5B4F&title_color=D98327&text_color=ECE8AF&icon_color=4A943E" alt="dinacom-real"/></a>
+  <a href="https://github.com/Anargyass/aether-wms"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-dpkp.vercel.app/api/pin/?username=anargyass&repo=aether-wms&bg_color=170C22&border_color=7A4A78&title_color=F4A6C8&text_color=FFFFFF&icon_color=F8E08E"><img src="https://github-readme-stats-dpkp.vercel.app/api/pin/?username=anargyass&repo=aether-wms&bg_color=FFFFFF&border_color=F27FB0&title_color=5A0F38&text_color=7D3459&icon_color=DDA520" alt="aether-wms"/></picture></a>
+  <a href="https://github.com/Anargyass/dinacom-real"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-dpkp.vercel.app/api/pin/?username=anargyass&repo=dinacom-real&bg_color=170C22&border_color=7A4A78&title_color=F4A6C8&text_color=FFFFFF&icon_color=F8E08E"><img src="https://github-readme-stats-dpkp.vercel.app/api/pin/?username=anargyass&repo=dinacom-real&bg_color=FFFFFF&border_color=F27FB0&title_color=5A0F38&text_color=7D3459&icon_color=DDA520" alt="dinacom-real"/></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/Anargyass/solarwise-fe"><img src="https://github-readme-stats-dpkp.vercel.app/api/pin/?username=anargyass&repo=solarwise-fe&bg_color=0E2620&border_color=2A5B4F&title_color=D98327&text_color=ECE8AF&icon_color=4A943E" alt="solarwise-fe"/></a>
-  <a href="https://github.com/Anargyass/shutterspace-be"><img src="https://github-readme-stats-dpkp.vercel.app/api/pin/?username=anargyass&repo=shutterspace-be&bg_color=0E2620&border_color=2A5B4F&title_color=D98327&text_color=ECE8AF&icon_color=4A943E" alt="shutterspace-be"/></a>
+  <a href="https://github.com/Anargyass/solarwise-fe"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-dpkp.vercel.app/api/pin/?username=anargyass&repo=solarwise-fe&bg_color=170C22&border_color=7A4A78&title_color=F4A6C8&text_color=FFFFFF&icon_color=F8E08E"><img src="https://github-readme-stats-dpkp.vercel.app/api/pin/?username=anargyass&repo=solarwise-fe&bg_color=FFFFFF&border_color=F27FB0&title_color=5A0F38&text_color=7D3459&icon_color=DDA520" alt="solarwise-fe"/></picture></a>
+  <a href="https://github.com/Anargyass/shutterspace-be"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-dpkp.vercel.app/api/pin/?username=anargyass&repo=shutterspace-be&bg_color=170C22&border_color=7A4A78&title_color=F4A6C8&text_color=FFFFFF&icon_color=F8E08E"><img src="https://github-readme-stats-dpkp.vercel.app/api/pin/?username=anargyass&repo=shutterspace-be&bg_color=FFFFFF&border_color=F27FB0&title_color=5A0F38&text_color=7D3459&icon_color=DDA520" alt="shutterspace-be"/></picture></a>
 </p>
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats-dpkp.vercel.app/api?username=anargyass&show_icons=true&bg_color=0E2620&border_color=2A5B4F&title_color=D98327&text_color=ECE8AF&icon_color=4A943E" width="450" alt="GitHub stats"/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-dpkp.vercel.app/api?username=anargyass&show_icons=true&bg_color=170C22&border_color=7A4A78&title_color=F4A6C8&text_color=FFFFFF&icon_color=F8E08E"><img src="https://github-readme-stats-dpkp.vercel.app/api?username=anargyass&show_icons=true&bg_color=FFFFFF&border_color=F27FB0&title_color=5A0F38&text_color=7D3459&icon_color=DDA520" width="450" alt="GitHub stats"/></picture>
 </p>
 <p align="center">
-  <img src="https://github-readme-stats-dpkp.vercel.app/api/top-langs/?username=anargyass&layout=compact&bg_color=0E2620&border_color=2A5B4F&title_color=D98327&text_color=ECE8AF" width="450" alt="Top languages"/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-dpkp.vercel.app/api/top-langs/?username=anargyass&layout=compact&bg_color=170C22&border_color=7A4A78&title_color=F4A6C8&text_color=FFFFFF"><img src="https://github-readme-stats-dpkp.vercel.app/api/top-langs/?username=anargyass&layout=compact&bg_color=FFFFFF&border_color=F27FB0&title_color=5A0F38&text_color=7D3459" width="450" alt="Top languages"/></picture>
 </p>
 
 ## 📫 Connect with Me
 <p align="center">
   <a href="https://www.linkedin.com/in/anargya-shafa-setiyadi-putra-ba9621379">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge" height="40" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-F4A6C8?logo=linkedin&logoColor=5A0F38&style=for-the-badge" height="40" alt="LinkedIn"/>
   </a>
   <a href="mailto:seoulinfinite@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge" height="40" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-F4A6C8?logo=gmail&logoColor=5A0F38&style=for-the-badge" height="40" alt="Email"/>
   </a>
 </p>
