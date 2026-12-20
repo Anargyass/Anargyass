@@ -22,7 +22,7 @@ IT undergraduate at **Institut Teknologi Sepuluh Nopember (ITS)**, expected 2029
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-cards-nine.vercel.app/api/prestasi?theme=dark">
-    <img src="https://readme-cards-nine.vercel.app/api/prestasi?theme=light" width="560" alt="1st Place, HOLOGY 9.0 IoT Innovation Proposal, Universitas Brawijaya, 2026: bioacoustic forest monitoring with TinyML and LoRa, 1st of 10 finalists. 2nd Place, Dinacom 11.0, Universitas Dian Nuswantoro, 2026: adaptive learning app for children with dyslexia, 12-hour hackathon, 2nd of 10 finalists. Certificate of Appreciation, ITS Bug Bounty Program, 2026: responsibly reported a file upload vulnerability in an official university web app.">
+    <img src="https://readme-cards-nine.vercel.app/api/prestasi?theme=light" width="560" alt="1st Place, HOLOGY 9.0 IoT Innovation Proposal, Universitas Brawijaya, 2026: solo-built forest sound classifier running its own CNN on an ESP32-S3, 1st of 10 finalists. 2nd Place, Dinacom 11.0, Universitas Dian Nuswantoro, 2026: adaptive learning app for children with dyslexia, 12-hour hackathon, 2nd of 10 finalists. Certificate of Appreciation, ITS Bug Bounty Program, 2026: responsibly reported a file upload vulnerability in an official university web app.">
   </picture>
 </p>
 <p align="center">
@@ -50,7 +50,6 @@ IT undergraduate at **Institut Teknologi Sepuluh Nopember (ITS)**, expected 2029
 <p align="center">
   <b>IoT & ML</b><br>
   <img src="https://img.shields.io/badge/ESP32--S3-F4A6C8?logo=espressif&logoColor=5A0F38&style=for-the-badge" alt="ESP32-S3"/>
-  <img src="https://img.shields.io/badge/LoRa-F4A6C8?style=for-the-badge" alt="LoRa"/>
   <img src="https://img.shields.io/badge/Arduino-F4A6C8?logo=arduino&logoColor=5A0F38&style=for-the-badge" alt="Arduino"/>
   <img src="https://img.shields.io/badge/TensorFlow%20%2F%20TinyML-F4A6C8?logo=tensorflow&logoColor=5A0F38&style=for-the-badge" alt="TensorFlow / TinyML"/>
 </p>
