@@ -5,16 +5,20 @@
   </picture>
 </p>
 
-<h3 align="center">I built an on-device TinyML forest-monitoring prototype in under a week and took 1st of 10 finalists at HOLOGY 9.0.</h3>
+<h3 align="center">I build secure web systems and IoT devices, from prototype to production.</h3>
 
-IT undergraduate at **Institut Teknologi Sepuluh Nopember (ITS)**, expected 2029, interested in using technology to address social and environmental challenges.  
-Interests: **Web Development**, **Cybersecurity**, and **IoT**.
+IT undergraduate at **Institut Teknologi Sepuluh Nopember (ITS)**, expected 2029, interested in using technology to address social and environmental challenges.
 
-**Now:** External Affairs Intern at HMIT ITS, and building a fullstack web app for a Web Programming course.
+**Now:** External Affairs Intern at HMIT ITS. Recently shipped **Pemira**, a campus e-voting system on Azure (Rust + Next.js) with MFA, WAF, and TLS-verified database connections.
 
-**Languages:** Indonesian (native) · English (proficient) · Javanese (conversational) · Arabic & Korean (basic)
+**Languages:** Indonesian (native), English (proficient), Javanese (conversational), Arabic and Korean (basic)
 
-## 🏆 Achievements
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-cards-nine.vercel.app/api/judul?id=achievements&theme=dark">
+    <img src="https://readme-cards-nine.vercel.app/api/judul?id=achievements&theme=light" width="860" alt="Achievements">
+  </picture>
+</p>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-cards-nine.vercel.app/api/prestasi?theme=dark">
@@ -25,7 +29,12 @@ Interests: **Web Development**, **Cybersecurity**, and **IoT**.
   <sub>Dinacom 11.0 project: <a href="https://github.com/Anargyass/dinacom-real">dinacom-real</a></sub>
 </p>
 
-## 🧰 Toolbox
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-cards-nine.vercel.app/api/judul?id=toolbox&theme=dark">
+    <img src="https://readme-cards-nine.vercel.app/api/judul?id=toolbox&theme=light" width="860" alt="Toolbox">
+  </picture>
+</p>
 <p align="center">
   <b>Build</b><br>
   <img src="https://img.shields.io/badge/Next.js-F4A6C8?logo=nextdotjs&logoColor=5A0F38&style=for-the-badge" alt="Next.js"/>
@@ -34,6 +43,9 @@ Interests: **Web Development**, **Cybersecurity**, and **IoT**.
   <img src="https://img.shields.io/badge/TypeScript-F4A6C8?logo=typescript&logoColor=5A0F38&style=for-the-badge" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/PostgreSQL-F4A6C8?logo=postgresql&logoColor=5A0F38&style=for-the-badge" alt="PostgreSQL"/>
   <img src="https://img.shields.io/badge/Microsoft%20Azure-F4A6C8?style=for-the-badge" alt="Microsoft Azure"/>
+  <img src="https://img.shields.io/badge/Rust-F4A6C8?logo=rust&logoColor=5A0F38&style=for-the-badge" alt="Rust"/>
+  <img src="https://img.shields.io/badge/Docker-F4A6C8?logo=docker&logoColor=5A0F38&style=for-the-badge" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Nginx-F4A6C8?logo=nginx&logoColor=5A0F38&style=for-the-badge" alt="Nginx"/>
 </p>
 <p align="center">
   <b>IoT & ML</b><br>
@@ -55,22 +67,37 @@ Interests: **Web Development**, **Cybersecurity**, and **IoT**.
   <img src="https://img.shields.io/badge/Claude-F4A6C8?logo=claude&logoColor=5A0F38&style=for-the-badge" alt="Claude"/>
 </p>
 
-## 🚀 Featured projects
-<p align="center">
-  <a href="https://github.com/Anargyass/aether-wms"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-dpkp.vercel.app/api/pin/?username=anargyass&repo=aether-wms&bg_color=170C22&border_color=7A4A78&title_color=F4A6C8&text_color=FFFFFF&icon_color=F8E08E"><img src="https://github-readme-stats-dpkp.vercel.app/api/pin/?username=anargyass&repo=aether-wms&bg_color=FFFFFF&border_color=F27FB0&title_color=5A0F38&text_color=7D3459&icon_color=DDA520" alt="aether-wms"/></picture></a>
-  <a href="https://github.com/Anargyass/dinacom-real"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-dpkp.vercel.app/api/pin/?username=anargyass&repo=dinacom-real&bg_color=170C22&border_color=7A4A78&title_color=F4A6C8&text_color=FFFFFF&icon_color=F8E08E"><img src="https://github-readme-stats-dpkp.vercel.app/api/pin/?username=anargyass&repo=dinacom-real&bg_color=FFFFFF&border_color=F27FB0&title_color=5A0F38&text_color=7D3459&icon_color=DDA520" alt="dinacom-real"/></picture></a>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-cards-nine.vercel.app/api/judul?id=projects&theme=dark">
+    <img src="https://readme-cards-nine.vercel.app/api/judul?id=projects&theme=light" width="860" alt="Featured projects">
+  </picture>
 </p>
 <p align="center">
+  <a href="https://github.com/Anargyass/FP-KJK-APP"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-dpkp.vercel.app/api/pin/?username=anargyass&repo=FP-KJK-APP&bg_color=170C22&border_color=7A4A78&title_color=F4A6C8&text_color=FFFFFF&icon_color=F8E08E"><img src="https://github-readme-stats-dpkp.vercel.app/api/pin/?username=anargyass&repo=FP-KJK-APP&bg_color=FFFFFF&border_color=F27FB0&title_color=5A0F38&text_color=7D3459&icon_color=DDA520" alt="FP-KJK-APP"/></picture></a>
+  <a href="https://github.com/bahzaff/FP_IoT_DASHBOARD"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-dpkp.vercel.app/api/pin/?username=bahzaff&repo=FP_IoT_DASHBOARD&bg_color=170C22&border_color=7A4A78&title_color=F4A6C8&text_color=FFFFFF&icon_color=F8E08E"><img src="https://github-readme-stats-dpkp.vercel.app/api/pin/?username=bahzaff&repo=FP_IoT_DASHBOARD&bg_color=FFFFFF&border_color=F27FB0&title_color=5A0F38&text_color=7D3459&icon_color=DDA520" alt="FP_IoT_DASHBOARD"/></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Anargyass/dinacom-real"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-dpkp.vercel.app/api/pin/?username=anargyass&repo=dinacom-real&bg_color=170C22&border_color=7A4A78&title_color=F4A6C8&text_color=FFFFFF&icon_color=F8E08E"><img src="https://github-readme-stats-dpkp.vercel.app/api/pin/?username=anargyass&repo=dinacom-real&bg_color=FFFFFF&border_color=F27FB0&title_color=5A0F38&text_color=7D3459&icon_color=DDA520" alt="dinacom-real"/></picture></a>
   <a href="https://github.com/Anargyass/solarwise-fe"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-dpkp.vercel.app/api/pin/?username=anargyass&repo=solarwise-fe&bg_color=170C22&border_color=7A4A78&title_color=F4A6C8&text_color=FFFFFF&icon_color=F8E08E"><img src="https://github-readme-stats-dpkp.vercel.app/api/pin/?username=anargyass&repo=solarwise-fe&bg_color=FFFFFF&border_color=F27FB0&title_color=5A0F38&text_color=7D3459&icon_color=DDA520" alt="solarwise-fe"/></picture></a>
-  <a href="https://github.com/Anargyass/shutterspace-be"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-dpkp.vercel.app/api/pin/?username=anargyass&repo=shutterspace-be&bg_color=170C22&border_color=7A4A78&title_color=F4A6C8&text_color=FFFFFF&icon_color=F8E08E"><img src="https://github-readme-stats-dpkp.vercel.app/api/pin/?username=anargyass&repo=shutterspace-be&bg_color=FFFFFF&border_color=F27FB0&title_color=5A0F38&text_color=7D3459&icon_color=DDA520" alt="shutterspace-be"/></picture></a>
 </p>
 
-## 📊 Top Languages
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-cards-nine.vercel.app/api/judul?id=languages&theme=dark">
+    <img src="https://readme-cards-nine.vercel.app/api/judul?id=languages&theme=light" width="860" alt="Top languages">
+  </picture>
+</p>
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-dpkp.vercel.app/api/top-langs/?username=anargyass&layout=compact&bg_color=170C22&border_color=7A4A78&title_color=F4A6C8&text_color=FFFFFF"><img src="https://github-readme-stats-dpkp.vercel.app/api/top-langs/?username=anargyass&layout=compact&bg_color=FFFFFF&border_color=F27FB0&title_color=5A0F38&text_color=7D3459" width="450" alt="Top languages"/></picture>
 </p>
 
-## 📫 Connect with Me
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-cards-nine.vercel.app/api/judul?id=connect&theme=dark">
+    <img src="https://readme-cards-nine.vercel.app/api/judul?id=connect&theme=light" width="860" alt="Connect">
+  </picture>
+</p>
 <p align="center">
   <a href="https://www.linkedin.com/in/anargya-shafa-setiyadi-putra-ba9621379">
     <img src="https://img.shields.io/badge/LinkedIn-F4A6C8?logo=linkedin&logoColor=5A0F38&style=for-the-badge" height="40" alt="LinkedIn"/>
